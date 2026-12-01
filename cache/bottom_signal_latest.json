@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": true,
-   "value": "差 22.2 / 5日均 23.0",
+   "value": "差 22.3 / 5日均 23.0",
    "manual": false,
    "observe": false
   },
@@ -42,7 +42,7 @@
    "group": "02 股價走勢",
    "name": "未破前低",
    "ok": true,
-   "value": "今低 39,904 / 前10日低 35,442",
+   "value": "今低 47,767 / 前10日低 45,398",
    "manual": false,
    "observe": false
   },
@@ -50,8 +50,8 @@
    "key": "px_higher_low",
    "group": "02 股價走勢",
    "name": "低點墊高",
-   "ok": false,
-   "value": "前低 37,837 → 新低 35,442",
+   "ok": null,
+   "value": "轉折點不足",
    "manual": false,
    "observe": false
   },
@@ -60,7 +60,7 @@
    "group": "02 股價走勢",
    "name": "強K守收盤",
    "ok": true,
-   "value": "收 41,120(紅K,下影 93%)",
+   "value": "收 47,940(紅K,下影 28%)",
    "manual": false,
    "observe": false
   },
@@ -69,7 +69,7 @@
    "group": "02 股價走勢",
    "name": "連2天守住",
    "ok": true,
-   "value": "守 35,442(最近轉折低 11/23)",
+   "value": "守 45,398(最近轉折低 09/14)",
    "manual": false,
    "observe": false
   },
@@ -141,7 +141,7 @@
    "group": "05 期貨與大戶",
    "name": "外資期貨空單回補",
    "ok": false,
-   "value": "淨額 -107,503 → -109,983 口",
+   "value": "淨額 -109,983 → -109,983 口",
    "manual": false,
    "observe": false
   },
@@ -158,8 +158,8 @@
    "key": "tsmc_no_low",
    "group": "06 台積電",
    "name": "台積止穩不破低",
-   "ok": true,
-   "value": "今低 2,205 / 前10日低 1,970",
+   "ok": false,
+   "value": "今低 2,360 / 前10日低 2,380",
    "manual": false,
    "observe": false
   },
@@ -167,8 +167,8 @@
    "key": "tsmc_ma",
    "group": "06 台積電",
    "name": "台積翻紅站MA5",
-   "ok": true,
-   "value": "收 2,280 / MA5 2,197",
+   "ok": false,
+   "value": "收 2,370 / MA5 2,399",
    "manual": false,
    "observe": false
   },
@@ -186,7 +186,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美元指數回落",
    "ok": false,
-   "value": "103.7 → 104.4",
+   "value": "103.7 → 104.3",
    "manual": false,
    "observe": false
   },
@@ -195,7 +195,7 @@
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
    "ok": true,
-   "value": "USDTWD 33.19 → 32.84",
+   "value": "USDTWD 32.92 → 32.85",
    "manual": false,
    "observe": true
   },
@@ -234,6 +234,6 @@
  "level": 0,
  "level_label": "高度恐慌",
  "level_icon": "🔴",
- "n_ok": 10,
- "generated_at": "2026-12-01 05:20"
+ "n_ok": 8,
+ "generated_at": "2026-12-01 12:07"
 }

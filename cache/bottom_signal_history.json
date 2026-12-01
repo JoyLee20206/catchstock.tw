@@ -3929,7 +3929,7 @@
   {
     "date": "2026-12-01",
     "level": 0,
-    "n_ok": 10,
+    "n_ok": 8,
     "vixtwn": 44.28,
     "items": {
       "gate": false,
@@ -3937,7 +3937,7 @@
       "vix_spread": true,
       "vix_spike": null,
       "px_no_low": true,
-      "px_higher_low": false,
+      "px_higher_low": null,
       "px_strong_k": true,
       "px_hold": true,
       "vol_spike_down": false,
@@ -3949,8 +3949,8 @@
       "f_spot": true,
       "fi_cover": false,
       "pc_falloff": false,
-      "tsmc_no_low": true,
-      "tsmc_ma": true,
+      "tsmc_no_low": false,
+      "tsmc_ma": false,
       "us_10y": true,
       "dxy_fall": false,
       "twd_stable": true,
