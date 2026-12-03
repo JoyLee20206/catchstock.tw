@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": true,
-   "value": "差 19.9 / 5日均 25.1",
+   "value": "差 20.6 / 5日均 25.1",
    "manual": false,
    "observe": false
   },
@@ -32,8 +32,8 @@
    "key": "vix_spike",
    "group": "01 恐慌指數",
    "name": "爆衝後急殺",
-   "ok": null,
-   "value": "資料缺",
+   "ok": false,
+   "value": "日高 41.8 收 40.0(回落 4.4%)",
    "manual": false,
    "observe": false
   },
@@ -105,7 +105,7 @@
    "group": "04 信用與廣度",
    "name": "融資減幅收斂",
    "ok": true,
-   "value": "今 +2.4 萬張 / 近日均減 8.3 萬張",
+   "value": "今 +3.4 萬張 / 近日均減 8.3 萬張",
    "manual": false,
    "observe": true
   },
@@ -131,8 +131,8 @@
    "key": "f_spot",
    "group": "05 期貨與大戶",
    "name": "外資現貨賣超收斂",
-   "ok": false,
-   "value": "今 -34.5 萬張 / 近5日均賣 18.8 萬張",
+   "ok": true,
+   "value": "今 +8.8 萬張 / 近5日均賣 13.5 萬張",
    "manual": false,
    "observe": false
   },
@@ -177,7 +177,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美債殖利率回升",
    "ok": true,
-   "value": "4.92% → 5.08%",
+   "value": "5.05% → 5.07%",
    "manual": false,
    "observe": false
   },
@@ -186,7 +186,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美元指數回落",
    "ok": false,
-   "value": "104.7 → 104.9",
+   "value": "104.7 → 105.0",
    "manual": false,
    "observe": false
   },
@@ -204,7 +204,7 @@
    "group": "07 國際資金(輔助)",
    "name": "費半未破前低",
    "ok": true,
-   "value": "今低 9,499 / 前10日低 8,129",
+   "value": "今低 9,670 / 前10日低 8,129",
    "manual": false,
    "observe": true
   },
@@ -234,6 +234,6 @@
  "level": 2,
  "level_label": "在打底",
  "level_icon": "🟠",
- "n_ok": 10,
- "generated_at": "2026-12-03 18:10"
+ "n_ok": 11,
+ "generated_at": "2026-12-03 23:59"
 }
