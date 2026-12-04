@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": false,
-   "value": "差 22.5 / 5日均 23.8(美VIX升所致,不算)",
+   "value": "差 21.1 / 5日均 23.8(美VIX升所致,不算)",
    "manual": false,
    "observe": false
   },
@@ -122,8 +122,8 @@
    "key": "fut_basis",
    "group": "05 期貨與大戶",
    "name": "逆價差→正價差站穩",
-   "ok": false,
-   "value": "價差 -273",
+   "ok": null,
+   "value": "資料缺",
    "manual": false,
    "observe": false
   },
@@ -140,8 +140,8 @@
    "key": "fi_cover",
    "group": "05 期貨與大戶",
    "name": "外資期貨空單回補",
-   "ok": true,
-   "value": "淨額 -106,688 → -103,586 口",
+   "ok": false,
+   "value": "淨額 -103,586 → -103,586 口",
    "manual": false,
    "observe": false
   },
@@ -149,8 +149,8 @@
    "key": "pc_falloff",
    "group": "05 期貨與大戶",
    "name": "P/C比從極端回落",
-   "ok": null,
-   "value": "資料缺",
+   "ok": true,
+   "value": "72% → 58%",
    "manual": false,
    "observe": false
   },
@@ -177,7 +177,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美債殖利率回升",
    "ok": false,
-   "value": "5.08% → 5.00%",
+   "value": "5.08% → 5.02%",
    "manual": false,
    "observe": false
   },
@@ -185,8 +185,8 @@
    "key": "dxy_fall",
    "group": "07 國際資金(輔助)",
    "name": "美元指數回落",
-   "ok": true,
-   "value": "104.8 → 104.8",
+   "ok": false,
+   "value": "104.8 → 104.9",
    "manual": false,
    "observe": false
   },
@@ -195,7 +195,7 @@
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
    "ok": false,
-   "value": "USDTWD 32.90 → 33.02",
+   "value": "USDTWD 32.90 → 33.04",
    "manual": false,
    "observe": true
   },
@@ -236,6 +236,6 @@
  "level": 0,
  "level_label": "高度恐慌",
  "level_icon": "🔴",
- "n_ok": 5,
- "generated_at": "2026-12-05 00:56"
+ "n_ok": 4,
+ "generated_at": "2026-12-05 05:33"
 }
