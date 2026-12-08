@@ -3929,7 +3929,7 @@
   {
     "date": "2026-12-08",
     "level": 0,
-    "n_ok": 6,
+    "n_ok": 5,
     "vixtwn": 46.12,
     "items": {
       "gate": false,
@@ -3947,13 +3947,13 @@
       "breadth_falloff": false,
       "fut_basis": false,
       "f_spot": true,
-      "fi_cover": true,
+      "fi_cover": false,
       "pc_falloff": false,
       "tsmc_no_low": true,
       "tsmc_ma": false,
       "us_10y": false,
       "dxy_fall": true,
-      "twd_stable": true,
+      "twd_stable": false,
       "sox_no_low": true,
       "news_dulled": false,
       "news_resolved": false
