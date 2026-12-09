@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "items": [
   {
    "key": "gate",
    "group": "01 恐慌指數",
    "name": "跌破 40 ★閘門",
    "ok": false,
-   "value": "今 43.4 / 昨 46.1",
+   "value": "今 42.6 / 昨 43.4",
    "manual": false,
    "observe": false
   },
@@ -15,7 +15,7 @@
    "group": "01 恐慌指數",
    "name": "續降 38",
    "ok": false,
-   "value": "今 43.4",
+   "value": "今 42.6",
    "manual": false,
    "observe": false
   },
@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": true,
-   "value": "差 21.6 / 5日均 22.5",
+   "value": "差 21.9 / 5日均 22.1",
    "manual": false,
    "observe": false
   },
@@ -42,7 +42,7 @@
    "group": "02 股價走勢",
    "name": "未破前低",
    "ok": true,
-   "value": "今低 38,244 / 前10日低 36,682",
+   "value": "今低 38,323 / 前10日低 36,682",
    "manual": false,
    "observe": false
   },
@@ -59,8 +59,8 @@
    "key": "px_strong_k",
    "group": "02 股價走勢",
    "name": "強K守收盤",
-   "ok": true,
-   "value": "收 38,977(紅K,下影 73%)",
+   "ok": false,
+   "value": "收 38,633(黑K,下影 48%)",
    "manual": false,
    "observe": false
   },
@@ -78,7 +78,7 @@
    "group": "03 成交量",
    "name": "爆量下跌",
    "ok": false,
-   "value": "量 0.63 兆(0.68×均) +0.2%",
+   "value": "量 0.57 兆(0.62×均) -0.9%",
    "manual": false,
    "observe": false
   },
@@ -87,7 +87,7 @@
    "group": "03 成交量",
    "name": "量縮止穩",
    "ok": true,
-   "value": "量縮 +0.2%",
+   "value": "量縮 -0.9%",
    "manual": false,
    "observe": false
   },
@@ -96,7 +96,7 @@
    "group": "03 成交量",
    "name": "帶量上漲",
    "ok": false,
-   "value": "量縮 +0.2%",
+   "value": "量縮 -0.9%",
    "manual": false,
    "observe": false
   },
@@ -105,7 +105,7 @@
    "group": "04 信用與廣度",
    "name": "融資減幅收斂",
    "ok": true,
-   "value": "今 +1.0 萬張 / 近日均減 8.3 萬張",
+   "value": "今 +2.3 萬張 / 近日均減 8.3 萬張",
    "manual": false,
    "observe": true
   },
@@ -113,8 +113,8 @@
    "key": "breadth_falloff",
    "group": "04 信用與廣度",
    "name": "跌家比從極端回落",
-   "ok": true,
-   "value": "跌家比 89% → 21%",
+   "ok": false,
+   "value": "跌家比 21% → 67%",
    "manual": false,
    "observe": true
   },
@@ -122,8 +122,8 @@
    "key": "fut_basis",
    "group": "05 期貨與大戶",
    "name": "逆價差→正價差站穩",
-   "ok": true,
-   "value": "價差 +92",
+   "ok": false,
+   "value": "價差 -0",
    "manual": false,
    "observe": false
   },
@@ -132,7 +132,7 @@
    "group": "05 期貨與大戶",
    "name": "外資現貨賣超收斂",
    "ok": true,
-   "value": "今 +1.2 萬張 / 近5日均賣 24.7 萬張",
+   "value": "今 -25.9 萬張 / 近5日均賣 30.4 萬張",
    "manual": false,
    "observe": false
   },
@@ -141,7 +141,7 @@
    "group": "05 期貨與大戶",
    "name": "外資期貨空單回補",
    "ok": false,
-   "value": "淨額 -97,085 → -97,085 口",
+   "value": "淨額 -97,085 → -97,463 口",
    "manual": false,
    "observe": false
   },
@@ -150,7 +150,7 @@
    "group": "05 期貨與大戶",
    "name": "P/C比從極端回落",
    "ok": false,
-   "value": "55% → 51%",
+   "value": "51% → 53%",
    "manual": false,
    "observe": false
   },
@@ -159,7 +159,7 @@
    "group": "06 台積電",
    "name": "台積止穩不破低",
    "ok": true,
-   "value": "今低 2,105 / 前10日低 2,020",
+   "value": "今低 2,100 / 前10日低 2,020",
    "manual": false,
    "observe": false
   },
@@ -168,7 +168,7 @@
    "group": "06 台積電",
    "name": "台積翻紅站MA5",
    "ok": false,
-   "value": "收 2,130 / MA5 2,231",
+   "value": "收 2,120 / MA5 2,193",
    "manual": false,
    "observe": false
   },
@@ -177,7 +177,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美債殖利率回升",
    "ok": false,
-   "value": "5.02% → 5.00%",
+   "value": "5.00% → 4.94%",
    "manual": false,
    "observe": false
   },
@@ -186,7 +186,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美元指數回落",
    "ok": true,
-   "value": "104.9 → 104.8",
+   "value": "104.6 → 104.6",
    "manual": false,
    "observe": false
   },
@@ -195,7 +195,7 @@
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
    "ok": true,
-   "value": "USDTWD 33.04 → 32.96",
+   "value": "USDTWD 33.04 → 33.00",
    "manual": false,
    "observe": true
   },
@@ -204,7 +204,7 @@
    "group": "07 國際資金(輔助)",
    "name": "費半未破前低",
    "ok": true,
-   "value": "今低 8,851 / 前10日低 8,129",
+   "value": "今低 8,870 / 前10日低 8,129",
    "manual": false,
    "observe": true
   },
@@ -229,11 +229,11 @@
  ],
  "alerts": [],
  "manual_flags": {},
- "vixtwn": 43.41,
- "fi_net_today": -97085,
+ "vixtwn": 42.59,
+ "fi_net_today": -97463,
  "level": 0,
  "level_label": "高度恐慌",
  "level_icon": "🔴",
- "n_ok": 9,
- "generated_at": "2026-12-09 08:13"
+ "n_ok": 7,
+ "generated_at": "2026-12-10 07:23"
 }
