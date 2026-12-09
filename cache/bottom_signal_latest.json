@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": true,
-   "value": "差 21.7 / 5日均 22.5",
+   "value": "差 21.6 / 5日均 22.5",
    "manual": false,
    "observe": false
   },
@@ -141,7 +141,7 @@
    "group": "05 期貨與大戶",
    "name": "外資期貨空單回補",
    "ok": false,
-   "value": "淨額 -96,978 → -97,085 口",
+   "value": "淨額 -97,085 → -97,085 口",
    "manual": false,
    "observe": false
   },
@@ -186,7 +186,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美元指數回落",
    "ok": true,
-   "value": "104.9 → 104.7",
+   "value": "104.9 → 104.8",
    "manual": false,
    "observe": false
   },
@@ -194,8 +194,8 @@
    "key": "twd_stable",
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
-   "ok": false,
-   "value": "USDTWD 32.92 → 32.95",
+   "ok": true,
+   "value": "USDTWD 33.04 → 32.96",
    "manual": false,
    "observe": true
   },
@@ -235,5 +235,5 @@
  "level_label": "高度恐慌",
  "level_icon": "🔴",
  "n_ok": 9,
- "generated_at": "2026-12-09 04:19"
+ "generated_at": "2026-12-09 08:13"
 }
