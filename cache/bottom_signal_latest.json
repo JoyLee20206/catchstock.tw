@@ -33,7 +33,7 @@
    "group": "01 恐慌指數",
    "name": "爆衝後急殺",
    "ok": null,
-   "value": "資料缺",
+   "value": "日資料尚未更新到今天",
    "manual": false,
    "observe": false
   },
@@ -41,8 +41,8 @@
    "key": "px_no_low",
    "group": "02 股價走勢",
    "name": "未破前低",
-   "ok": true,
-   "value": "今低 38,738 / 前10日低 38,244",
+   "ok": false,
+   "value": "今低 36,744 / 前10日低 38,244",
    "manual": false,
    "observe": false
   },
@@ -60,7 +60,7 @@
    "group": "02 股價走勢",
    "name": "強K守收盤",
    "ok": false,
-   "value": "收 38,880(黑K,下影 16%)",
+   "value": "收 36,814(黑K,下影 7%)",
    "manual": false,
    "observe": false
   },
@@ -150,7 +150,7 @@
    "group": "05 期貨與大戶",
    "name": "P/C比從極端回落",
    "ok": false,
-   "value": "53% → 55%",
+   "value": "55% → 56%",
    "manual": false,
    "observe": false
   },
@@ -158,8 +158,8 @@
    "key": "tsmc_no_low",
    "group": "06 台積電",
    "name": "台積止穩不破低",
-   "ok": true,
-   "value": "今低 2,110 / 前10日低 2,100",
+   "ok": false,
+   "value": "今低 2,000 / 前10日低 2,100",
    "manual": false,
    "observe": false
   },
@@ -168,7 +168,7 @@
    "group": "06 台積電",
    "name": "台積翻紅站MA5",
    "ok": false,
-   "value": "收 2,110 / MA5 2,152",
+   "value": "收 2,010 / MA5 2,102",
    "manual": false,
    "observe": false
   },
@@ -195,7 +195,7 @@
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
    "ok": false,
-   "value": "USDTWD 32.96 → 33.07",
+   "value": "USDTWD 32.96 → 33.05",
    "manual": false,
    "observe": true
   },
@@ -234,6 +234,6 @@
  "level": 0,
  "level_label": "高度恐慌",
  "level_icon": "🔴",
- "n_ok": 6,
- "generated_at": "2026-12-11 09:28"
+ "n_ok": 4,
+ "generated_at": "2026-12-11 14:42"
 }
