@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": false,
-   "value": "差 15.1 / 5日均 18.5(美VIX升所致,不算)",
+   "value": "差 15.5 / 5日均 20.0(美VIX升所致,不算)",
    "manual": false,
    "observe": false
   },
@@ -42,7 +42,7 @@
    "group": "02 股價走勢",
    "name": "未破前低",
    "ok": false,
-   "value": "今低 35,981 / 前10日低 36,744",
+   "value": "今低 34,848 / 前10日低 35,981",
    "manual": false,
    "observe": false
   },
@@ -59,8 +59,8 @@
    "key": "px_strong_k",
    "group": "02 股價走勢",
    "name": "強K守收盤",
-   "ok": false,
-   "value": "收 36,102(黑K,下影 17%)",
+   "ok": true,
+   "value": "收 36,867(紅K,下影 96%)",
    "manual": false,
    "observe": false
   },
@@ -68,7 +68,7 @@
    "key": "px_hold",
    "group": "02 股價走勢",
    "name": "連2天守住",
-   "ok": true,
+   "ok": false,
    "value": "守 35,442(最近轉折低 11/23)",
    "manual": false,
    "observe": false
@@ -140,8 +140,8 @@
    "key": "fi_cover",
    "group": "05 期貨與大戶",
    "name": "外資期貨空單回補",
-   "ok": false,
-   "value": "淨額 -93,429 → -93,429 口",
+   "ok": true,
+   "value": "淨額 -93,429 → -91,932 口",
    "manual": false,
    "observe": false
   },
@@ -159,7 +159,7 @@
    "group": "06 台積電",
    "name": "台積止穩不破低",
    "ok": false,
-   "value": "今低 1,995 / 前10日低 2,000",
+   "value": "今低 1,960 / 前10日低 1,995",
    "manual": false,
    "observe": false
   },
@@ -168,7 +168,7 @@
    "group": "06 台積電",
    "name": "台積翻紅站MA5",
    "ok": false,
-   "value": "收 2,000 / MA5 2,058",
+   "value": "收 2,020 / MA5 2,038",
    "manual": false,
    "observe": false
   },
@@ -177,7 +177,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美債殖利率回升",
    "ok": false,
-   "value": "4.88% → 4.84%",
+   "value": "4.93% → 4.86%",
    "manual": false,
    "observe": false
   },
@@ -195,7 +195,7 @@
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
    "ok": false,
-   "value": "USDTWD 33.04 → 33.11",
+   "value": "USDTWD 33.04 → 33.08",
    "manual": false,
    "observe": true
   },
@@ -204,7 +204,7 @@
    "group": "07 國際資金(輔助)",
    "name": "費半未破前低",
    "ok": true,
-   "value": "今低 8,838 / 前10日低 8,784",
+   "value": "今低 8,883 / 前10日低 8,784",
    "manual": false,
    "observe": true
   },
@@ -232,10 +232,10 @@
  ],
  "manual_flags": {},
  "vixtwn": 40.49,
- "fi_net_today": -93429,
+ "fi_net_today": -91932,
  "level": 0,
  "level_label": "高度恐慌",
  "level_icon": "🔴",
- "n_ok": 2,
- "generated_at": "2026-12-16 11:41"
+ "n_ok": 3,
+ "generated_at": "2026-12-16 14:43"
 }
