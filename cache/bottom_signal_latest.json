@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": false,
-   "value": "差 16.4 / 5日均 18.5(美VIX升所致,不算)",
+   "value": "差 15.1 / 5日均 18.5(美VIX升所致,不算)",
    "manual": false,
    "observe": false
   },
@@ -32,8 +32,8 @@
    "key": "vix_spike",
    "group": "01 恐慌指數",
    "name": "爆衝後急殺",
-   "ok": false,
-   "value": "日高 40.8 收 40.5(回落 0.8%)",
+   "ok": null,
+   "value": "資料缺",
    "manual": false,
    "observe": false
   },
@@ -105,7 +105,7 @@
    "group": "04 信用與廣度",
    "name": "融資減幅收斂",
    "ok": true,
-   "value": "今 -1.7 萬張 / 近日均減 8.9 萬張",
+   "value": "今 -0.1 萬張 / 近日均減 8.7 萬張",
    "manual": false,
    "observe": true
   },
@@ -132,7 +132,7 @@
    "group": "05 期貨與大戶",
    "name": "外資現貨賣超收斂",
    "ok": true,
-   "value": "今 -9.3 萬張 / 近5日均賣 30.5 萬張",
+   "value": "今 -15.8 萬張 / 近5日均賣 26.6 萬張",
    "manual": false,
    "observe": false
   },
@@ -140,8 +140,8 @@
    "key": "fi_cover",
    "group": "05 期貨與大戶",
    "name": "外資期貨空單回補",
-   "ok": true,
-   "value": "淨額 -96,653 → -93,429 口",
+   "ok": false,
+   "value": "淨額 -93,429 → -93,429 口",
    "manual": false,
    "observe": false
   },
@@ -177,7 +177,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美債殖利率回升",
    "ok": false,
-   "value": "4.93% → 4.86%",
+   "value": "4.88% → 4.84%",
    "manual": false,
    "observe": false
   },
@@ -186,7 +186,7 @@
    "group": "07 國際資金(輔助)",
    "name": "美元指數回落",
    "ok": false,
-   "value": "105.5 → 105.9",
+   "value": "105.5 → 106.0",
    "manual": false,
    "observe": false
   },
@@ -195,7 +195,7 @@
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
    "ok": false,
-   "value": "USDTWD 33.04 → 33.09",
+   "value": "USDTWD 33.04 → 33.11",
    "manual": false,
    "observe": true
   },
@@ -204,7 +204,7 @@
    "group": "07 國際資金(輔助)",
    "name": "費半未破前低",
    "ok": true,
-   "value": "今低 8,883 / 前10日低 8,784",
+   "value": "今低 8,838 / 前10日低 8,784",
    "manual": false,
    "observe": true
   },
@@ -236,6 +236,6 @@
  "level": 0,
  "level_label": "高度恐慌",
  "level_icon": "🔴",
- "n_ok": 3,
- "generated_at": "2026-12-15 18:55"
+ "n_ok": 2,
+ "generated_at": "2026-12-16 11:41"
 }
