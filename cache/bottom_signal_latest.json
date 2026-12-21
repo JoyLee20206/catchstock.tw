@@ -24,7 +24,7 @@
    "group": "01 恐慌指數",
    "name": "差距收斂且VIXTWN降",
    "ok": false,
-   "value": "差 19.1 / 5日均 16.7",
+   "value": "差 19.7 / 5日均 16.7",
    "manual": false,
    "observe": false
   },
@@ -141,7 +141,7 @@
    "group": "05 期貨與大戶",
    "name": "外資期貨空單回補",
    "ok": false,
-   "value": "淨額 -104,631 → -107,488 口",
+   "value": "淨額 -107,488 → -107,488 口",
    "manual": false,
    "observe": false
   },
@@ -235,5 +235,5 @@
  "level_label": "在打底",
  "level_icon": "🟠",
  "n_ok": 11,
- "generated_at": "2026-12-22 01:51"
+ "generated_at": "2026-12-22 05:46"
 }
