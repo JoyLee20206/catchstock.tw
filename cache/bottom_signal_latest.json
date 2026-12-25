@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25",
+ "asof": "2026-12-26",
  "items": [
   {
    "key": "gate",
@@ -195,7 +195,7 @@
    "group": "07 國際資金(輔助)",
    "name": "台幣止貶回升",
    "ok": true,
-   "value": "USDTWD 33.08 → 32.99",
+   "value": "USDTWD 33.08 → 32.98",
    "manual": false,
    "observe": true
   },
@@ -237,5 +237,5 @@
  "level_label": "高度恐慌",
  "level_icon": "🔴",
  "n_ok": 8,
- "generated_at": "2026-12-25 23:40"
+ "generated_at": "2026-12-26 03:24"
 }
