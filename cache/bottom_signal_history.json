@@ -3929,7 +3929,7 @@
   {
     "date": "2026-12-29",
     "level": 0,
-    "n_ok": 9,
+    "n_ok": 8,
     "vixtwn": 39.72,
     "items": {
       "gate": false,
@@ -3947,7 +3947,7 @@
       "breadth_falloff": false,
       "fut_basis": true,
       "f_spot": true,
-      "fi_cover": true,
+      "fi_cover": false,
       "pc_falloff": true,
       "tsmc_no_low": true,
       "tsmc_ma": false,
